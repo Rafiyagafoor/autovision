@@ -1,0 +1,119 @@
+filename,expected_label
+cls_001.jpg,Front Bumper
+cls_002.jpg,Front Bumper
+cls_003.jpg,Front Bumper
+cls_004.jpg,Front Bumper
+cls_005.jpg,Front Bumper
+cls_006.jpg,Front Left Door
+cls_007.jpg,Front Left Door
+cls_008.jpg,Front Left Door
+cls_009.jpg,Front Left Door
+cls_010.jpg,Front Left Door
+cls_011.jpg,Front Left Wheel
+cls_012.jpg,Front Left Wheel
+cls_013.jpg,Front Left Wheel
+cls_014.jpg,Front Left Wheel
+cls_015.jpg,Front Left Wheel
+cls_016.jpg,Front Right Door
+cls_017.jpg,Front Right Door
+cls_018.jpg,Front Right Door
+cls_019.jpg,Front Right Door
+cls_020.jpg,Front Right Door
+cls_021.jpg,Front Right Wheel
+cls_022.jpg,Front Right Wheel
+cls_023.jpg,Front Right Wheel
+cls_024.jpg,Front Right Wheel
+cls_025.jpg,Front Right Wheel
+cls_026.jpg,Front View
+cls_027.jpg,Front View
+cls_028.jpg,Front View
+cls_029.jpg,Front View
+cls_030.jpg,Front View
+cls_031.jpg,Hood
+cls_032.jpg,Hood
+cls_033.jpg,Hood
+cls_034.jpg,Hood
+cls_035.jpg,Hood
+cls_036.jpg,Left Headlight
+cls_037.jpg,Left Headlight
+cls_038.jpg,Left Headlight
+cls_039.jpg,Left Headlight
+cls_040.jpg,Left Headlight
+cls_041.jpg,Left Side Mirror
+cls_042.jpg,Left Side Mirror
+cls_043.jpg,Left Side Mirror
+cls_044.jpg,Left Side View
+cls_045.jpg,Left Side View
+cls_046.jpg,Left Side View
+cls_047.jpg,Left Side View
+cls_048.jpg,Left Side View
+cls_049.jpg,Left Taillight
+cls_050.jpg,Left Taillight
+cls_051.jpg,Left Taillight
+cls_052.jpg,Left Taillight
+cls_053.jpg,Left Taillight
+cls_054.jpg,Rear Bumper
+cls_055.jpg,Rear Bumper
+cls_056.jpg,Rear Bumper
+cls_057.jpg,Rear Bumper
+cls_058.jpg,Rear Bumper
+cls_059.jpg,Rear Left Door
+cls_060.jpg,Rear Left Door
+cls_061.jpg,Rear Left Door
+cls_062.jpg,Rear Left Door
+cls_063.jpg,Rear Left Door
+cls_064.jpg,Rear Left Wheel
+cls_065.jpg,Rear Left Wheel
+cls_066.jpg,Rear Left Wheel
+cls_067.jpg,Rear Left Wheel
+cls_068.jpg,Rear Left Wheel
+cls_069.jpg,Rear Right Door
+cls_070.jpg,Rear Right Door
+cls_071.jpg,Rear Right Door
+cls_072.jpg,Rear Right Door
+cls_073.jpg,Rear Right Door
+cls_074.jpg,Rear Right Wheel
+cls_075.jpg,Rear Right Wheel
+cls_076.jpg,Rear Right Wheel
+cls_077.jpg,Rear Right Wheel
+cls_078.jpg,Rear Right Wheel
+cls_079.jpg,Rear View
+cls_080.jpg,Rear View
+cls_081.jpg,Rear View
+cls_082.jpg,Rear View
+cls_083.jpg,Rear View
+cls_084.jpg,Right Headlight
+cls_085.jpg,Right Headlight
+cls_086.jpg,Right Headlight
+cls_087.jpg,Right Headlight
+cls_088.jpg,Right Headlight
+cls_089.jpg,Right Side Mirror
+cls_090.jpg,Right Side Mirror
+cls_091.jpg,Right Side Mirror
+cls_092.jpg,Right Side Mirror
+cls_093.jpg,Right Side View
+cls_094.jpg,Right Side View
+cls_095.jpg,Right Side View
+cls_096.jpg,Right Side View
+cls_097.jpg,Right Side View
+cls_098.jpg,Right Taillight
+cls_099.jpg,Right Taillight
+cls_100.jpg,Right Taillight
+cls_101.jpg,Right Taillight
+cls_102.jpg,Right Taillight
+cls_103.jpg,Trunk / Tailgate
+cls_104.jpg,Trunk / Tailgate
+cls_105.jpg,Trunk / Tailgate
+cls_106.jpg,Trunk / Tailgate
+cls_107.jpg,Trunk / Tailgate
+cls_108.jpg,Unknown / Non-vehicle
+cls_109.jpg,Unknown / Non-vehicle
+cls_110.jpg,Unknown / Non-vehicle
+cls_111.jpg,Unknown / Non-vehicle
+cls_112.jpg,Unknown / Non-vehicle
+man_i01.jpg,Interior
+man_i02.jpg,Interior
+man_i03.jpg,Dashboard
+man_i04.jpg,Dashboard
+man_i05.jpg,Engine Bay
+man_i06.jpg,Engine Bay

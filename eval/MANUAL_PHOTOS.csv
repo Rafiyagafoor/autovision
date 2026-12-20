@@ -1,0 +1,7 @@
+filename,expected_label,what_to_find
+man_i01.jpg,Interior,car seats / cabin
+man_i02.jpg,Interior,front seats
+man_i03.jpg,Dashboard,dashboard
+man_i04.jpg,Dashboard,speedometer
+man_i05.jpg,Engine Bay,"open hood, engine"
+man_i06.jpg,Engine Bay,"engine, other car"

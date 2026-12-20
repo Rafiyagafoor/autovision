@@ -1,0 +1,67 @@
+filename,expected_label
+auto_001.jpg,Front Bumper
+auto_002.jpg,Front Bumper
+auto_003.jpg,Front Bumper
+auto_004.jpg,Front Left Door
+auto_005.jpg,Front Left Door
+auto_006.jpg,Front Left Door
+auto_007.jpg,Front Right Door
+auto_008.jpg,Front Right Door
+auto_009.jpg,Front Right Door
+auto_010.jpg,Hood
+auto_011.jpg,Hood
+auto_012.jpg,Hood
+auto_013.jpg,Left Headlight
+auto_014.jpg,Left Headlight
+auto_015.jpg,Left Headlight
+auto_016.jpg,Left Taillight
+auto_017.jpg,Left Taillight
+auto_018.jpg,Left Taillight
+auto_019.jpg,Rear Bumper
+auto_020.jpg,Rear Bumper
+auto_021.jpg,Rear Bumper
+auto_022.jpg,Rear Left Door
+auto_023.jpg,Rear Left Door
+auto_024.jpg,Rear Left Door
+auto_025.jpg,Rear Right Door
+auto_026.jpg,Rear Right Door
+auto_027.jpg,Rear Right Door
+auto_028.jpg,Right Headlight
+auto_029.jpg,Right Headlight
+auto_030.jpg,Right Headlight
+auto_031.jpg,Right Taillight
+auto_032.jpg,Right Taillight
+auto_033.jpg,Right Taillight
+auto_034.jpg,Trunk / Tailgate
+auto_035.jpg,Trunk / Tailgate
+auto_036.jpg,Trunk / Tailgate
+man_01.jpg,Front View
+man_02.jpg,Front View
+man_03.jpg,Front View
+man_04.jpg,Rear View
+man_05.jpg,Rear View
+man_06.jpg,Rear View
+man_07.jpg,Left Side View
+man_08.jpg,Left Side View
+man_09.jpg,Left Side View
+man_10.jpg,Right Side View
+man_11.jpg,Right Side View
+man_12.jpg,Right Side View
+man_13.jpg,Front Left Wheel
+man_14.jpg,Front Left Wheel
+man_15.jpg,Front Right Wheel
+man_16.jpg,Rear Left Wheel
+man_17.jpg,Rear Right Wheel
+man_18.jpg,Rear Right Wheel
+man_19.jpg,Interior
+man_20.jpg,Interior
+man_21.jpg,Interior
+man_22.jpg,Dashboard
+man_23.jpg,Dashboard
+man_24.jpg,Engine Bay
+man_25.jpg,Engine Bay
+man_26.jpg,Unknown / Non-vehicle
+man_27.jpg,Unknown / Non-vehicle
+man_28.jpg,Unknown / Non-vehicle
+man_29.jpg,Unknown / Non-vehicle
+man_30.jpg,Unknown / Non-vehicle

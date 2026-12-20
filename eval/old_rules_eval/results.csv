@@ -1,0 +1,37 @@
+#,file,expected,predicted,confidence,status,time_s,input_tokens,output_tokens,engine,reasoning,correct
+1,auto_001.jpg,Front Bumper,Front Bumper,95.0,Detected,5.58,,,yolo,Main part 'front_bumper' covers 26% of the photo,True
+2,auto_002.jpg,Front Bumper,Front Bumper,95.8,Detected,1.51,,,yolo,Main part 'front_bumper' covers 25% of the photo,True
+3,auto_003.jpg,Front Bumper,Right Headlight,83.9,Detected,0.57,,,yolo,Main part 'front_right_light' covers 5% of the photo,False
+4,auto_004.jpg,Front Left Door,Front Left Door,72.2,Detected,0.5,,,yolo,Main part 'front_left_door' covers 17% of the photo,True
+5,auto_005.jpg,Front Left Door,Front Left Door,83.2,Detected,0.39,,,yolo,Main part 'front_left_door' covers 16% of the photo,True
+6,auto_006.jpg,Front Left Door,Rear Left Door,52.9,Unclear,0.31,,,yolo,Main part 'back_left_door' covers 9% of the photo,False
+7,auto_007.jpg,Front Right Door,Front Right Door,84.2,Detected,0.61,,,yolo,Main part 'front_right_door' covers 18% of the photo,True
+8,auto_008.jpg,Front Right Door,Front Right Door,44.4,Unclear,0.54,,,yolo,Main part 'front_right_door' covers 7% of the photo,True
+9,auto_009.jpg,Front Right Door,Front Right Door,86.1,Detected,0.66,,,yolo,Main part 'front_right_door' covers 13% of the photo,True
+10,auto_010.jpg,Hood,Hood,94.2,Detected,0.41,,,yolo,Main part 'hood' covers 17% of the photo,True
+11,auto_011.jpg,Hood,Hood,85.7,Detected,0.42,,,yolo,Main part 'hood' covers 9% of the photo,True
+12,auto_012.jpg,Hood,Hood,91.3,Detected,0.59,,,yolo,Main part 'hood' covers 16% of the photo,True
+13,auto_013.jpg,Left Headlight,Front Bumper,59.7,Unclear,0.61,,,yolo,Main part 'front_bumper' covers 32% of the photo,False
+14,auto_014.jpg,Left Headlight,Trunk / Tailgate,45.3,Unclear,0.48,,,yolo,Main part 'trunk' covers 29% of the photo,False
+15,auto_015.jpg,Left Headlight,Left Headlight,44.0,Unclear,0.56,,,yolo,Main part 'front_left_light' covers 14% of the photo,True
+16,auto_016.jpg,Left Taillight,Right Taillight,80.7,Detected,0.55,,,yolo,Main part 'back_right_light' covers 9% of the photo,False
+17,auto_017.jpg,Left Taillight,Trunk / Tailgate,69.9,Unclear,0.63,,,yolo,Main part 'tailgate' covers 42% of the photo,False
+18,auto_018.jpg,Left Taillight,Front Bumper,53.2,Unclear,0.48,,,yolo,Main part 'front_bumper' covers 40% of the photo,False
+19,auto_019.jpg,Rear Bumper,Rear Right Wheel,80.7,Detected,0.39,,,yolo,Main part 'wheel' covers 16% of the photo,False
+20,auto_020.jpg,Rear Bumper,Rear Bumper,82.9,Detected,0.76,,,yolo,Main part 'back_bumper' covers 18% of the photo,True
+21,auto_021.jpg,Rear Bumper,Rear Bumper,93.7,Detected,0.65,,,yolo,Main part 'back_bumper' covers 26% of the photo,True
+22,auto_022.jpg,Rear Left Door,Front Right Door,65.6,Unclear,0.42,,,yolo,Main part 'front_right_door' covers 17% of the photo,False
+23,auto_023.jpg,Rear Left Door,Rear Right Door,39.4,Unclear,0.52,,,yolo,Main part 'back_right_door' covers 9% of the photo,False
+24,auto_024.jpg,Rear Left Door,Rear Left Door,96.9,Detected,0.63,,,yolo,Main part 'back_left_door' covers 19% of the photo,True
+25,auto_025.jpg,Rear Right Door,Front Right Door,77.1,Detected,0.31,,,yolo,Main part 'front_right_door' covers 10% of the photo,False
+26,auto_026.jpg,Rear Right Door,Rear Right Door,93.0,Detected,0.61,,,yolo,Main part 'back_door' covers 16% of the photo,True
+27,auto_027.jpg,Rear Right Door,Rear Right Door,91.2,Detected,0.57,,,yolo,Main part 'back_right_door' covers 11% of the photo,True
+28,auto_028.jpg,Right Headlight,Right Headlight,77.3,Detected,0.21,,,yolo,Main part 'front_right_light' covers 12% of the photo,True
+29,auto_029.jpg,Right Headlight,Right Headlight,58.2,Unclear,0.28,,,yolo,Main part 'front_right_light' covers 9% of the photo,True
+30,auto_030.jpg,Right Headlight,Hood,88.9,Detected,0.49,,,yolo,Main part 'hood' covers 23% of the photo,False
+31,auto_031.jpg,Right Taillight,Rear Bumper,35.1,Unclear,0.74,,,yolo,Main part 'back_bumper' covers 24% of the photo,False
+32,auto_032.jpg,Right Taillight,Trunk / Tailgate,56.4,Unclear,0.68,,,yolo,Main part 'trunk' covers 46% of the photo,False
+33,auto_033.jpg,Right Taillight,Trunk / Tailgate,43.1,Unclear,0.35,,,yolo,Main part 'tailgate' covers 26% of the photo,False
+34,auto_034.jpg,Trunk / Tailgate,Trunk / Tailgate,90.8,Detected,0.68,,,yolo,Main part 'trunk' covers 26% of the photo,True
+35,auto_035.jpg,Trunk / Tailgate,Trunk / Tailgate,86.3,Detected,0.54,,,yolo,Main part 'trunk' covers 13% of the photo,True
+36,auto_036.jpg,Trunk / Tailgate,Trunk / Tailgate,56.1,Unclear,0.71,,,yolo,Main part 'tailgate' covers 17% of the photo,True
